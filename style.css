@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+header{
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: blueviolet;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+main{
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    background-color: rgb(61, 151, 235);
+}
+
+#esquerda{
+    width: 50vw;
+    height: 80vh;
+    display: flex;
+    background-color: blue;
+    align-items: center;
+    justify-content: center;
+}
+
+#direita{
+    width: 50vw;
+    height: 80vh;
+    display: flex;
+    background-color: rgb(129, 33, 207);
+    align-items: center;
+    justify-content: center;
+}
